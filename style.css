@@ -305,7 +305,7 @@ a { color: inherit; }
   background: #171717;
 }
 
-.importance-section .importance-art { margin-bottom: 440px; }
+.importance-section .importance-art { margin-bottom: -440px; margin-top:500px;}
 .importance-section .section-kicker { color: var(--secondary); }
 .importance-section .section-heading h2 { color: var(--white); }
 
