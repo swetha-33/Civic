@@ -332,7 +332,7 @@ a { color: inherit; }
   object-fit: cover;
   object-position: center;
   opacity: 1;
-  transform: translateY(-425px);
+  transform: translateY(425px);
 }
 
 .importance-icons {
