@@ -6,6 +6,7 @@
 
 :root {
   --primary: #000;
+
   --secondary: #ffab00;
   --secondary-deep: #f5a000;
   --cream: #f9f3e8;
@@ -271,7 +272,6 @@ a { color: inherit; }
 .how-section .step-card-image,
 .how-section .steps-carousel-dots { display: none; }
 
-/* CATEGORIES */
 /* CATEGORIES */
 .categories-section { 
     background: #fff;
@@ -774,6 +774,10 @@ a { color: inherit; }
   }
 
   /* Categories */
+  .categories-section {
+    padding-bottom: 180px;
+  }
+
   .category-grid {
     grid-template-columns: repeat(2,minmax(0,1fr));
     gap: 18px;
