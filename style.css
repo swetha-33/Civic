@@ -303,7 +303,7 @@ a { color: inherit; }
   overflow: hidden;
   padding-bottom: 0;
   background: #171717;
-  margin-top:150px;
+  margin-top:100px;
 }
 
 .importance-section .importance-art { margin-bottom: -440px;}
@@ -1288,6 +1288,7 @@ a { color: inherit; }
   /* Footer */
   .site-footer {
     padding-top: 100px;
+    margin-top: 100px;
   }
 
   .footer-tagline {
